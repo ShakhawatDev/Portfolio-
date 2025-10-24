@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AgriHub - Cards Demo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet">
+</head>
+<body id="AgroGpt" class="bg-green-50">
+
+  <nav class="navbar bg-green-600 text-white px-6">
+    <div class="flex-1 text-xl font-bold">AgriHub</div>
+  </nav>
+
+  <main class="p-6">
+    <!-- Controls (search/filter) -->
+    <div class="mb-6 flex gap-4">
+      <input id="search" placeholder="Search guides..." class="input input-bordered w-full max-w-md" />
+      <select id="filter" class="select select-bordered">
+        <option value="">All</option>
+        <option value="rice">Rice</option>
+        <option value="vegetable">Vegetable</option>
+      </select>
+    </div>
+
+    <!-- CARD CONTAINER (dynamic injection) -->
+    <div id="cardsContainer" class="grid gap-6 grid-cols-1 sm:grid-cols-2 md:grid-cols-3"></div>
+
+    <!-- Template for a single card -->
+    <template id="cardTemplate">
+      <div class="card bg-white shadow-md rounded-lg overflow-hidden cursor-pointer hover:shadow-lg transition">
+        <img class="w-full h-40 object-cover" src="" alt="image" />
+        <div class="p-4">
+          <h3 class="card-title text-lg font-bold mb-1"></h3>
+          <p class="card-summary text-sm text-gray-600 mb-3"></p>
+          <div class="flex justify-between items-center">
+            <span class="badge badge-primary card-category"></span>
+            <button class="btn btn-ghost btn-sm view-details">View</button>
+          </div>
+        </div>
+      </div>
+    </template>
+
+    <!-- DETAILS SECTION (populate on click) -->
+    <section id="detailSection" class="mt-10 hidden">
+      <div class="card bg-white p-6 shadow rounded-lg">
+        <div class="flex gap-6">
+          <img id="detailImage" class="w-48 h-32 object-cover rounded" src="" alt="detail image" />
+          <div>
+            <h2 id="detailTitle" class="text-2xl font-bold"></h2>
+            <p id="detailCategory" class="text-sm text-gray-500 mb-2"></p>
+            <p id="detailText" class="text-gray-700"></p>
+            <div class="mt-4">
+              <button id="backBtn" class="btn btn-outline">Back to cards</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="AgroGpt.js"></script>
+</body>
+</html>

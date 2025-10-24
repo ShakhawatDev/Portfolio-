@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crop Filter</title>
+
+    <!-- ✅ Tailwind & DaisyUI -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet" />
+
+    <style>
+        /* Custom styles for better visual consistency */
+        .category-card {
+            transition: all 0.3s ease;
+        }
+
+        .category-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Ensure consistent card height */
+        .card {
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-body {
+            flex-grow: 1;
+        }
+    </style>
+</head>
+
+<body class="bg-green-50">
+
+    <section id="crops" class="py-16">
+        <!-- Title + Dropdown -->
+        <div class="flex flex-col md:flex-row justify-center items-center gap-4 mb-12 px-4">
+
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-green-700 mb-3">Farming Guides Section</h2>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+                    Explore step-by-step tutorials and practical farming techniques designed to
+                    improve productivity, sustainability, and crop quality. Each guide focuses on
+                    a specific type of crop, season, or farming method.
+                </p>
+         
+
+            <!-- ✅ Dropdown Filter -->
+            <select id="categorySelect" class="select select-bordered w-full md:w-auto mt-4">
+                <option value="all">All Crops</option>
+                <option value="rice">Rice</option>
+                <option value="tomato">Tomato</option>
+                <option value="wheat">Wheat</option>
+                <option value="corn">Corn</option>
+                <option value="potato">Potato</option>
+                <option value="soybean">Soybean</option>
+                <option value="banana">Banana</option>
+                <option value="onion">Onion</option>
+                <option value="pepper">Pepper</option>
+            </select>
+               </div>
+        </div>
+
+
+        <!-- ✅ 9 Crop Cards -->
+        <div id="Crop9card" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 px-4 md:px-8">
+
+
+            <!-- Rice -->
+            <div id="rice" class="card bg-white shadow-lg border category-card">
+                <figure><img src="" class="rounded-t-lg w-full"></figure>
+                <div class="card-body">
+                    <h3 class="card-title text-green-800 text-2xl">🌾 Rice</h3>
+                    <p>Rice is a staple food for more than half of the world's population. It thrives in warm, humid
+                        climates with plenty of water.</p>
+                </div>
+            </div>
+
+            <!-- Tomato -->
+            <div id="tomato" class="card bg-white shadow-lg border category-card">
+                <figure><img src="to" class="rounded-t-lg w-full"></figure>
+                <div class="card-body">
+                    <h3 class="card-title text-green-800 text-2xl">🍅 Tomato</h3>
+                    <p>Tomatoes are warm-season crops that require full sun and well-drained soil. They're rich in
+                        vitamins and antioxidants.</p>
+                </div>
+            </div>
+
+            <!-- Wheat -->
+            <div id="wheat" class="card bg-white shadow-lg border category-card">
+                <figure><img src="t" class="rounded-t-lg w-full"></figure>
+                <div class="card-body">
+                    <h3 class="card-title text-green-800 text-2xl">🌾 Wheat</h3>
+                    <p>Wheat is a cereal grain grown worldwide. It's a primary source of nutrition and is used to make
+                        flour for bread, pasta, and more.</p>
+                </div>
+            </div>
+
+            <!-- Corn -->
+            <div id="corn" class="card bg-white shadow-lg border category-card">
+                <figure><img src="" class="rounded-t-lg w-full"></figure>
+                <div class="card-body">
+                    <h3 class="card-title text-green-800 text-2xl">🌽 Corn</h3>
+                    <p>Corn is a versatile crop used for human consumption, animal feed, and industrial products. It
+                        requires warm temperatures and ample sunlight.</p>
+                </div>
+            </div>
+
+            <!-- Potato -->
+            <div id="potato" class="card bg-white shadow-lg border category-card">
+                <figure><img src="to" class="rounded-t-lg w-full"></figure>
+                <div class="card-body">
+                    <h3 class="card-title text-green-800 text-2xl">🥔 Potato</h3>
+                    <p>Potatoes are root vegetables that grow best in cool climates with well-drained soil. They're a
+                        good source of carbohydrates and vitamins.</p>
+                </div>
+            </div>
+
+            <!-- Soybean -->
+            <div id="soybean" class="card bg-white shadow-lg border category-card">
+                <figure><img src="ean" class="rounded-t-lg w-full"></figure>
+                <div class="card-body">
+                    <h3 class="card-title text-green-800 text-2xl">🌱 Soybean</h3>
+                    <p>Soybeans are legumes rich in protein and oil. They're used for animal feed, cooking oil, tofu,
+                        and many processed foods.</p>
+                </div>
+            </div>
+
+            <!-- Banana hidden -->
+            <div id="banana" class="card bg-white shadow-lg border category-card hidden">
+                <figure><img src="na" class="rounded-t-lg w-full"></figure>
+                <div class="card-body">
+                    <h3 class="card-title text-green-800 text-2xl">🍌 Banana</h3>
+                    <p>Bananas grow in tropical climates and are one of the most popular fruits worldwide. They're rich
+                        in potassium and other essential nutrients.</p>
+                </div>
+            </div>
+
+            <!-- Onion hidden -->
+            <div id="onion" class="card bg-white shadow-lg border category-card hidden">
+                <figure><img src="n" class="rounded-t-lg w-full"></figure>
+                <div class="card-body">
+                    <h3 class="card-title text-green-800 text-2xl">🧅 Onion</h3>
+                    <p>Onions are bulb vegetables used in cooking worldwide. They grow best in well-drained soil with
+                        moderate temperatures.</p>
+                </div>
+            </div>
+
+            <!-- Pepper hidden-->
+            <div id="pepper" class="card bg-white shadow-lg border category-card hidden">
+                <figure><img src="er" class="rounded-t-lg w-full"></figure>
+                <div class="card-body">
+                    <h3 class="card-title text-green-800 text-2xl">🌶 Pepper</h3>
+                    <p>Peppers come in many varieties, from sweet bell peppers to spicy chili peppers. They thrive in
+                        warm climates with plenty of sunlight.</p>
+                </div>
+            </div>
+
+        </div>
+        <div class="text-center mt-6">
+            <button id="seeMoreBtn" class="btn btn-success">See More</button>
+        </div>
+    </section>
+
+
+    <!-- ✅ Fixed JS Filter ✅ -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const categorySelect = document.getElementById("categorySelect");
+            const cards = document.querySelectorAll(".category-card");
+
+            // Check if there's a hash in the URL and set the filter accordingly
+            if (window.location.hash) {
+                const hashValue = window.location.hash.substring(1); // Remove the # symbol
+                if (categorySelect.querySelector(`option[value="${hashValue}"]`)) {
+                    categorySelect.value = hashValue;
+                    filterCards(hashValue);
+                }
+            }
+
+            categorySelect.addEventListener("change", function () {
+                const value = this.value;
+                filterCards(value);
+
+                if (value !== "all") {
+                    location.hash = value;
+                } else {
+                    history.replaceState(null, null, " ");
+                    window.scrollTo({ top: 0, behavior: "smooth" });
+                }
+            });
+
+            function filterCards(value) {
+                cards.forEach(card => {
+                    if (value === "all" || card.id === value) {
+                        card.style.display = "block";
+                    } else {
+                        card.style.display = "none";
+                    }
+                });
+            }
+        });
+    </script>
+    <script>
+        const categorySelect = document.getElementById('categorySelect');
+        const cropCards = document.querySelectorAll('#Crop9card .card');
+        const seeMoreBtn = document.getElementById('seeMoreBtn');
+
+        let showingAll = false;
+
+        // প্রথমে শুধুমাত্র প্রথম 6 কার্ড দেখাবে
+        function initializeCards() {
+            cropCards.forEach((card, index) => {
+                if (index < 6) {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+            seeMoreBtn.classList.remove('hidden'); // বাটন দেখাবে
+            showingAll = false;
+        }
+
+        initializeCards();
+
+        // ড্রপডাউন ফিল্টার
+        categorySelect.addEventListener('change', () => {
+            const selected = categorySelect.value;
+
+            cropCards.forEach(card => {
+                if (selected === 'all') {
+                    // সব কার্ড দেখাবে
+                    card.classList.remove('hidden');
+                } else {
+                    // নির্বাচিত ক্যাটাগরির কার্ড দেখাবে
+                    if (card.id === selected) {
+                        card.classList.remove('hidden');
+                    } else {
+                        card.classList.add('hidden');
+                    }
+                }
+            });
+
+            // যদি "All" না হয়, see more button লুকাবে
+            if (selected !== 'all') {
+                seeMoreBtn.classList.add('hidden');
+            } else {
+                // All হলে initializeCards অনুযায়ী বাটন দেখাবে
+                initializeCards();
+            }
+        });
+
+        // See More বাটন ক্লিক
+        seeMoreBtn.addEventListener('click', () => {
+            cropCards.forEach(card => card.classList.remove('hidden'));
+            seeMoreBtn.classList.add('hidden'); // বাটন লুকাবে
+            showingAll = true;
+        });
+    </script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <section id="guides" class="py-16 bg-white">
+
+    <div class="text-center mb-12">
+      <h2 class="text-4xl font-bold text-green-700 mb-3">Farming Guides Section</h2>
+      <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+        Explore step-by-step tutorials and practical farming techniques designed to 
+        improve productivity, sustainability, and crop quality. Each guide focuses on 
+        a specific type of crop, season, or farming method.
+      </p>
+    </div>
+    <!-- 🪴 Guide Cards -->
+    <div class="grid md:grid-cols-3 gap-8 px-8">
+      
+      <div id="rice" class="card bg-green-50 shadow-lg hover:shadow-2xl transition-all duration-300">
+        <div class="card-body">
+          <h3 class="card-title text-2xl text-green-800">🌾 Rice Cultivation</h3>
+          <p>Learn modern water management, transplanting, and harvesting methods for rice farming.</p>
+          <div class="card-actions justify-end">
+            <button onclick= my_modal_1.showModal() class="btn btn-outline btn-success "> Reed more..</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card bg-green-50 shadow-lg hover:shadow-2xl transition-all duration-300">
+        <div class="card-body">
+          <h3 class="card-title text-2xl text-green-800">🥕 Vegetable Gardening</h3>
+          <p>Discover how to grow organic vegetables seasonally using sustainable soil and compost practices.</p>
+          <div class="card-actions justify-end">
+            <button onclick= my_modal_1.showModal() class="btn btn-outline btn-success">Read More</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card bg-green-50 shadow-lg hover:shadow-2xl transition-all duration-300">
+        <div class="card-body">
+          <h3 class="card-title text-2xl text-green-800">🌱 Soil Fertility Improvement</h3>
+          <p>Understand soil types, natural fertilizers, and eco-friendly ways to increase soil health.</p>
+          <div class="card-actions justify-end">
+            <button  class="btn btn-outline btn-success" onclick="my_modal_1.showModal()">Read More</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 📚 Tips -->
+    <div class="text-center mt-16">
+      <p class="text-lg text-gray-700 max-w-3xl mx-auto">
+        Each guide includes categorized information based on crop type, season, and farming technique —
+        ensuring you get accurate, practical, and easy-to-follow steps for effective farming.
+      </p>
+    </div>
+  
+
+</section>
+<!-- Model Section -->
+ <!-- Open the modal using ID.showModal() method -->
+
+<dialog id="my_modal_1" class="modal">
+  <div class="modal-box">
+    <div class="max-w-full  bg-white shadow-xl rounded-xl p-6">
+        <!-- Title -->
+        <h1 class="text-4xl font-bold text-green-800 mb-4">🥕 Vegetable Gardening</h1>
+
+        <!-- Description -->
+        <p class="text-lg mb-6">
+            Learn step-by-step how to grow organic vegetables seasonally using sustainable soil and compost practices. Perfect for beginners and advanced gardeners alike.
+        </p>
+
+        <!-- List / Summary -->
+        <h2 class="text-2xl font-semibold mb-2">Key Points:</h2>
+        <ul class="list-disc list-inside mb-6 text-green-700">
+            <li>Choose the right seasonal vegetables</li>
+            <li>Prepare nutrient-rich compost</li>
+            <li>Organic pest control techniques</li>
+            <li>Watering and sunlight requirements</li>
+        </ul>
+
+        <!-- Q&A Section -->
+        <h2 class="text-2xl font-semibold mb-2">Frequently Asked Questions:</h2>
+        <div class="space-y-4">
+            <div class="bg-green-100 p-4 rounded">
+                <h3 class="font-bold">Q: Can I grow vegetables in small spaces?</h3>
+                <p>A: Yes! Use container gardening or vertical gardening techniques.</p>
+            </div>
+            <div class="bg-green-100 p-4 rounded">
+                <h3 class="font-bold">Q: How often should I water my plants?</h3>
+                <p>A: Generally 2-3 times a week, but adjust based on soil and climate.</p>
+            </div>
+        </div>
+
+        <!-- Back Button -->
+        <div class="justify-between flex">
+            <div class="mt-6">
+            <a href="index.html" class="btn btn-outline btn-success">Home</a>
+        </div>
+        <div class="mt-6">
+            <a href="#contact" class="btn btn-outline btn-success">Contact</a>
+        </div>
+        </div>
+    </div>
+    <div class="modal-action justify-center items-center">
+      <form method="dialog">
+        <!-- if there is a button in form, it will close the modal -->
+        <button class="btn text-red-600"><span class="ext-red-600 se">Close</span></button>
+      </form>
+    </div>
+  </div>
+</dialog>
+</body>
+</html>

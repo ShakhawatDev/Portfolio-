@@ -1,0 +1,26 @@
+[
+  {
+    "id": "rice-01",
+    "title": "Rice Farming - Intro",
+    "category": "rice",
+    "image": "https://via.placeholder.com/600x400?text=Rice",
+    "summary": "Effective rice cultivation methods and water management tips.",
+    "detail": "Full step-by-step rice farming guide: soil prep, transplanting, fertilizer schedule, pest control and harvest tips."
+  },
+  {
+    "id": "veg-01",
+    "title": "Vegetable Gardening Basics",
+    "category": "vegetable",
+    "image": "https://via.placeholder.com/600x400?text=Vegetable",
+    "summary": "Grow organic vegetables in your home garden with these steps.",
+    "detail": "Detailed vegetable guide: seasonal planning, seed selection, bed preparation, organic fertilization, irrigation, and harvesting."
+  },
+  {
+    "id": "soil-01",
+    "title": "Soil Fertility Tips",
+    "category": "soil",
+    "image": "https://via.placeholder.com/600x400?text=Soil",
+    "summary": "Improve soil health naturally with compost and crop rotation.",
+    "detail": "Soil testing, pH correction, use of green manure, composting techniques and rotation strategies."
+  }
+]

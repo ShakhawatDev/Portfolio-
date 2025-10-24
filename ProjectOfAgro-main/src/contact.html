@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <section id="contact" class="bg-green-100 py-16">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center text-green-700 mb-6">
+        📞 Contact Agricultural Experts
+      </h2>
+      <p class="text-center text-gray-700 mb-10 max-w-2xl mx-auto">
+        Have questions about farming, pest management, or crop improvement?
+        Fill out the form below and our agricultural experts will get back to you soon.
+      </p>
+
+      <div class="card bg-white shadow-2xl p-8 rounded-2xl">
+        <form class="space-y-6">
+          <!-- Name & Email -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+              <label class="label font-semibold text-gray-700">Full Name</label>
+              <input type="text" placeholder="Enter your full name" class="input input-bordered w-full" required>
+            </div>
+
+            <div>
+              <label class="label font-semibold text-gray-700">Email Address</label>
+              <input type="email" placeholder="example@email.com" class="input input-bordered w-full" required>
+            </div>
+          </div>
+
+          <!-- Expertise & Subject -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+              <label class="label font-semibold text-gray-700">Agricultural Expertise</label>
+              <select class="select select-bordered w-full">
+                <option disabled selected>Select your expertise</option>
+                <option>Farmer</option>
+                <option>Student / Researcher</option>
+                <option>Agriculture Officer</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="label font-semibold text-gray-700">Subject</label>
+              <input type="text" placeholder="Type your subject" class="input input-bordered w-full" required>
+            </div>
+          </div>
+
+          <!-- Message -->
+          <div>
+            <label class="label font-semibold text-gray-700">Your Message</label>
+            <textarea class="textarea textarea-bordered w-full h-32"
+              placeholder="Write your message or question here..."></textarea>
+          </div>
+
+          <!-- File Upload -->
+          <div>
+            <label class="label font-semibold text-gray-700">Attach Image / Document (optional)</label>
+            <input type="file" class="file-input file-input-bordered file-input-success w-full">
+          </div>
+
+          <!-- Submit Button -->
+          <div class="text-center pt-4">
+            <button class="btn btn-success text-white px-10 text-lg">
+              Submit Message
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="mt-12 text-center">
+        <p class="text-gray-600">Or reach us directly at:</p>
+        <p class="text-green-700 font-semibold text-lg">📧 agrihelpdesk@example.com</p>
+        <p class="text-green-700 font-semibold text-lg">📞 +880 1700 123 456</p>
+      </div>
+    </div>
+  </section>
+  
+</body>
+</html>
